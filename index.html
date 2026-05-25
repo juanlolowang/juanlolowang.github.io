@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juan Lolowang — Developer & Data Scientist</title>
+  <meta name="description" content="Portfolio of Juan Lolowang — a passionate developer and data scientist specializing in machine learning, time series forecasting, and full-stack web development.">
+  <meta name="keywords" content="Juan Lolowang, developer, data scientist, machine learning, portfolio, Python, Laravel, PHP">
+  <meta name="author" content="Juan Lolowang">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Juan Lolowang — Developer & Data Scientist">
+  <meta property="og:description" content="Exploring the intersection of data science, machine learning, and software engineering.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/101388083?v=4">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Background Effects -->
+  <div class="bg-noise" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--2" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--3" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="navbar">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">JL.</a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav__links" id="nav-links">
+        <a href="#about" class="nav__link" id="nav-about">Tentang</a>
+        <a href="#experience" class="nav__link" id="nav-experience">Pengalaman</a>
+        <a href="#projects" class="nav__link" id="nav-projects">Projek</a>
+        <a href="#skills" class="nav__link" id="nav-skills">Skills</a>
+        <a href="#contact" class="nav__link" id="nav-contact">Kontak</a>
+        <a href="https://github.com/juanlolowang" target="_blank" rel="noopener" class="nav__cta" id="nav-github">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container hero__content">
+      <div class="hero__badge">
+        <span class="hero__badge-dot"></span>
+        Open to opportunities
+      </div>
+
+      <div class="hero__avatar">
+        <img src="https://avatars.githubusercontent.com/u/101388083?v=4" alt="Juan Lolowang" width="120" height="120">
+      </div>
+
+      <p class="hero__greeting">const developer = "Juan Lolowang";</p>
+
+      <h1 class="hero__name">
+        Developer &<br>
+        <span class="hero__name-gradient">Data Scientist</span>
+      </h1>
+
+      <p class="hero__tagline">
+        Membangun solusi cerdas di persimpangan data science, machine learning, dan software engineering.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary" id="btn-see-projects">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          Lihat Projek
+        </a>
+        <a href="#contact" class="btn btn--outline" id="btn-contact-me">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Hubungi Saya
+        </a>
+        <a href="#" class="btn btn--outline" id="btn-cv" onclick="alert('Ini contoh tombol CV. Bisa dilink ke PDF kamu nanti!'); return false;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download CV
+        </a>
+      </div>
+
+      <div class="hero__scroll">
+        <span class="hero__scroll-text">Scroll</span>
+        <span class="hero__scroll-line"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">Tentang Saya</span>
+        <h2 class="section__title">Passionate about Data & Code</h2>
+        <p class="section__subtitle">Menggabungkan keahlian di data science dan web development untuk menciptakan solusi yang berdampak.</p>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__text reveal">
+          <p>
+          <div class="about__bio">
+            <p>Lulusan S1 Informatika Universitas Widyatama dengan pemahaman kuat di bidang teknologi informasi dan pengembangan sistem. Berpengalaman dalam membangun berbagai solusi berbasis teknologi, mulai dari website, sistem informasi, hingga aplikasi berbasis data menggunakan HTML, CSS, JavaScript, dan Laravel.</p>
+            <p>Memiliki sertifikasi Junior Web Programmer serta terbiasa bekerja dalam tim, mengelola proyek, dan memimpin kegiatan organisasi. Kombinasi keterampilan teknis, analitis, dan kepemimpinan menjadikan saya siap berkontribusi dalam pengembangan, implementasi, maupun optimalisasi sistem dan infrastruktur teknologi informasi di berbagai sektor.</p>
+          </div>
+
+          <div class="about__stats">
+            <div class="stat">
+              <div class="stat__number" id="stat-projects">10+</div>
+              <div class="stat__label">Projects</div>
+            </div>
+            <div class="stat">
+              <div class="stat__number" id="stat-gpa">3.28</div>
+              <div class="stat__label">GPA</div>
+            </div>
+            <div class="stat">
+              <div class="stat__number" id="stat-experience">3</div>
+              <div class="stat__label">Internships</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__skills reveal reveal-delay-2">
+          <div class="skill-card">
+            <div class="skill-card__header">
+              <div class="skill-card__icon skill-card__icon--purple">🧠</div>
+              <div class="skill-card__title">Machine Learning & AI</div>
+            </div>
+            <div class="skill-card__tags">
+              <span class="skill-tag">PatchTST</span>
+              <span class="skill-tag">ARIMA</span>
+              <span class="skill-tag">Wavelet Transform</span>
+              <span class="skill-tag">OPTICS Clustering</span>
+              <span class="skill-tag">Deep Learning</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card__header">
+              <div class="skill-card__icon skill-card__icon--teal">📊</div>
+              <div class="skill-card__title">Data Science & Analytics</div>
+            </div>
+            <div class="skill-card__tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Pandas</span>
+              <span class="skill-tag">NumPy</span>
+              <span class="skill-tag">Time Series</span>
+              <span class="skill-tag">ECM/VAR</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card__header">
+              <div class="skill-card__icon skill-card__icon--pink">🌐</div>
+              <div class="skill-card__title">Web Development</div>
+            </div>
+            <div class="skill-card__tags">
+              <span class="skill-tag">Laravel</span>
+              <span class="skill-tag">PHP</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">HTML/CSS</span>
+              <span class="skill-tag">Blade</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card__header">
+              <div class="skill-card__icon skill-card__icon--gold">⚡</div>
+              <div class="skill-card__title">IoT & Hardware</div>
+            </div>
+            <div class="skill-card__tags">
+              <span class="skill-tag">NFC</span>
+              <span class="skill-tag">Arduino</span>
+              <span class="skill-tag">Embedded Systems</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE SECTION ================= -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">Perjalanan</span>
+        <h2 class="section__title">Pengalaman & Pendidikan</h2>
+        <p class="section__subtitle">Riwayat pendidikan, pengalaman kerja, serta keaktifan di organisasi.</p>
+      </div>
+
+      <div class="timeline reveal reveal-delay-1">
+        <!-- Experience Category -->
+        <h3 class="timeline-category-title">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          Pengalaman Kerja
+        </h3>
+
+        <!-- Job 1 -->
+        <div class="timeline-item">
+          <span class="timeline-item__date">Sep 2024 - Dec 2024</span>
+          <h4 class="timeline-item__title">Full Stack Developer Internship</h4>
+          <div class="timeline-item__company">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            Bandung International Aviation - Bandung
+          </div>
+          <div class="timeline-item__desc">
+            <ul>
+              <li>Mengembangkan sistem pengelolaan data karyawan berbasis web untuk meningkatkan efisiensi administrasi.</li>
+              <li>Membangun website company profile yang memperkuat branding perusahaan.</li>
+              <li>Melakukan pengujian aplikasi untuk memastikan performa dan keamanan sistem.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Job 2 -->
+        <div class="timeline-item">
+          <span class="timeline-item__date">Feb 2024 - Jul 2024</span>
+          <h4 class="timeline-item__title">Back-End Developer Internship</h4>
+          <div class="timeline-item__company">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            Lembaga Bahasa Universitas Widyatama - Bandung
+          </div>
+          <div class="timeline-item__desc">
+            <ul>
+              <li>Mengembangkan website ujian TOEFL berbasis web dengan fitur interaktif.</li>
+              <li>Menambahkan dan mengoptimalkan fitur baru sehingga sistem lebih user-friendly.</li>
+              <li>Membuat sistem backup website untuk menjaga keberlangsungan layanan.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Job 3 -->
+        <div class="timeline-item">
+          <span class="timeline-item__date">Internship</span>
+          <h4 class="timeline-item__title">Machine Learning Intern</h4>
+          <div class="timeline-item__company">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            PT. Seikyo Indochem - Bandung
+          </div>
+          <div class="timeline-item__desc">
+            <ul>
+              <li>Mengembangkan Sistem Prediksi Bahan Baku menggunakan Python untuk mengoptimalkan manajemen stok obat.</li>
+              <li>Menerapkan algoritma Machine Learning yang berhasil memprediksi kebutuhan produksi dengan tingkat akurasi mencapai 90%.</li>
+              <li>Membantu divisi produksi dalam pengambilan keputusan berbasis data, berkontribusi pada pengurangan biaya penyimpanan dan pencegahan kekurangan stok (stockout).</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Education Category -->
+        <h3 class="timeline-category-title">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          Pendidikan
+        </h3>
+
+        <!-- Education 1 -->
+        <div class="timeline-item">
+          <span class="timeline-item__date">Sep 2021 - Aug 2025</span>
+          <h4 class="timeline-item__title">Bachelor of Teknik Informatika (GPA: 3.28/4.00)</h4>
+          <div class="timeline-item__company">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/></svg>
+            Universitas Widyatama - Bandung
+          </div>
+          <div class="timeline-item__desc">
+            <p>Memiliki minat pada pengembangan aplikasi, rekayasa perangkat lunak, dan berbagai bidang teknologi informasi yang mendukung pengembangan karier di industri teknologi.</p>
+          </div>
+        </div>
+
+        <!-- Organization Category -->
+        <h3 class="timeline-category-title">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Organisasi
+        </h3>
+
+        <!-- Org 1 -->
+        <div class="timeline-item">
+          <span class="timeline-item__date">Jul 2023 - Jun 2024</span>
+          <h4 class="timeline-item__title">Wakil Ketua Himpunan</h4>
+          <div class="timeline-item__company">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            Himpunan Mahasiswa Teknik Informatika - Bandung
+          </div>
+          <div class="timeline-item__desc">
+            <ul>
+              <li>Memimpin dan mengkoordinasi seluruh anggota himpunan.</li>
+              <li>Berperan aktif dalam pengambilan keputusan strategis dan perencanaan kegiatan.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Org 2 -->
+        <div class="timeline-item">
+          <span class="timeline-item__date">Jul 2022 - Jun 2023</span>
+          <h4 class="timeline-item__title">Anggota Divisi Seni & Olahraga</h4>
+          <div class="timeline-item__company">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            Himpunan Mahasiswa Teknik Informatika - Bandung
+          </div>
+          <div class="timeline-item__desc">
+            <ul>
+              <li>Mengkoordinasikan kegiatan seni & olahraga di dalam organisasi.</li>
+              <li>Berperan dalam perencanaan dan pelaksanaan berbagai acara yang melibatkan anggota.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">Projek</span>
+        <h2 class="section__title">Yang Sudah Saya Bangun</h2>
+        <p class="section__subtitle">Koleksi projek yang mencerminkan passion saya di bidang data science, AI, dan software engineering.</p>
+      </div>
+
+      <div class="projects__filter reveal reveal-delay-1" id="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ml">AI & Data Science</button>
+        <button class="filter-btn" data-filter="web">Web Development</button>
+        <button class="filter-btn" data-filter="iot">IoT</button>
+      </div>
+
+      <div class="projects__grid">
+
+        <!-- Featured: Wavelet ARIMA -->
+        <div class="project-card project-card--featured reveal" data-category="ml" id="project-wavelet-arima">
+          <img src="assets/wavelet_arima_1779695330245.png" alt="Wavelet ARIMA Forecasting" class="project-card__image" id="img-wavelet-arima" loading="lazy">
+          <div class="project-card__body">
+            <span class="project-card__category">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4"/><path d="M12 16V8"/></svg>
+              Featured • Machine Learning
+            </span>
+            <h3 class="project-card__title">Wavelet-ARIMA Forecasting</h3>
+            <p class="project-card__desc">Model hibrida yang menggabungkan Wavelet Transform dengan ARIMA untuk peramalan time series yang lebih akurat. Menggunakan dekomposisi wavelet untuk memisahkan komponen frekuensi tinggi dan rendah sebelum modeling.</p>
+            <div class="project-card__meta">
+              <div class="project-card__tech">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge tech-badge--teal">Wavelet</span>
+                <span class="tech-badge tech-badge--pink">ARIMA</span>
+              </div>
+              <a href="https://github.com/juanlolowang/wavelet-arima" target="_blank" rel="noopener" class="project-card__link" id="link-wavelet-arima">
+                GitHub
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stock PatchTST -->
+        <div class="project-card reveal reveal-delay-1" data-category="ml" id="project-stok-patchtst">
+          <img src="assets/stok_patchtst_1779695347989.png" alt="Stock PatchTST" class="project-card__image" id="img-stok-patchtst" loading="lazy">
+          <div class="project-card__body">
+            <span class="project-card__category">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              Deep Learning
+            </span>
+            <h3 class="project-card__title">Stock Price PatchTST</h3>
+            <p class="project-card__desc">Prediksi harga saham menggunakan arsitektur PatchTST (Patch Time Series Transformer) — model transformer terbaru untuk forecasting time series finansial.</p>
+            <div class="project-card__meta">
+              <div class="project-card__tech">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge tech-badge--teal">Transformer</span>
+              </div>
+              <a href="https://github.com/juanlolowang/stok-patchtst" target="_blank" rel="noopener" class="project-card__link" id="link-stok-patchtst">
+                GitHub
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Smart Fishery -->
+        <div class="project-card reveal reveal-delay-2" data-category="ml" id="project-smart-fishery">
+          <img src="assets/smart_fishery_1779695365302.png" alt="Smart Fishery Disease Detector" class="project-card__image" id="img-smart-fishery" loading="lazy">
+          <div class="project-card__body">
+            <span class="project-card__category">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              AI / Computer Vision
+            </span>
+            <h3 class="project-card__title">Smart Fishery Disease Detector</h3>
+            <p class="project-card__desc">Sistem deteksi penyakit ikan cerdas berbasis AI. Memanfaatkan teknik computer vision dan deep learning untuk mengidentifikasi penyakit pada ikan budidaya secara otomatis.</p>
+            <div class="project-card__meta">
+              <div class="project-card__tech">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge tech-badge--pink">AI</span>
+              </div>
+              <a href="https://github.com/juanlolowang/smart-fishery-disease-detector" target="_blank" rel="noopener" class="project-card__link" id="link-smart-fishery">
+                GitHub
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ECM VAR Indonesia -->
+        <div class="project-card reveal reveal-delay-1" data-category="ml" id="project-ecm-var">
+          <img src="assets/ecm_var_1779695380314.png" alt="ECM VAR Indonesia" class="project-card__image" id="img-ecm-var" loading="lazy">
+          <div class="project-card__body">
+            <span class="project-card__category">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+              Econometrics
+            </span>
+            <h3 class="project-card__title">ECM-VAR Indonesia</h3>
+            <p class="project-card__desc">Analisis ekonometrik menggunakan Error Correction Model (ECM) dan Vector Autoregression (VAR) untuk menganalisis hubungan variabel makroekonomi Indonesia.</p>
+            <div class="project-card__meta">
+              <div class="project-card__tech">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge tech-badge--gold">ECM</span>
+                <span class="tech-badge tech-badge--teal">VAR</span>
+              </div>
+              <a href="https://github.com/juanlolowang/ecm-var-indonesia" target="_blank" rel="noopener" class="project-card__link" id="link-ecm-var">
+                GitHub
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pertamina OPTICS -->
+        <div class="project-card reveal reveal-delay-2" data-category="ml" id="project-pertamina-optics">
+          <img src="assets/pertamina_optics_1779695394615.png" alt="Pertamina OPTICS" class="project-card__image" id="img-pertamina-optics" loading="lazy">
+          <div class="project-card__body">
+            <span class="project-card__category">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><path d="M10.4 21.9a10 10 0 0 0 9.941-15.416"/><path d="M13.5 2.1a10 10 0 0 0-9.841 15.416"/></svg>
+              Data Mining
+            </span>
+            <h3 class="project-card__title">Pertamina OPTICS Clustering</h3>
+            <p class="project-card__desc">Implementasi algoritma OPTICS (Ordering Points To Identify Clustering Structure) untuk analisis data Pertamina. Clustering density-based untuk pola distribusi.</p>
+            <div class="project-card__meta">
+              <div class="project-card__tech">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge tech-badge--gold">OPTICS</span>
+              </div>
+              <a href="https://github.com/juanlolowang/pertamina-optics" target="_blank" rel="noopener" class="project-card__link" id="link-pertamina-optics">
+                GitHub
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wavelet ARIMA Laravel -->
+        <div class="project-card reveal reveal-delay-3" data-category="web" id="project-wavelet-laravel">
+          <img src="assets/wavelet_laravel_1779695438777.png" alt="Wavelet ARIMA Laravel" class="project-card__image" id="img-wavelet-laravel" loading="lazy">
+          <div class="project-card__body">
+            <span class="project-card__category">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+              Full-Stack
+            </span>
+            <h3 class="project-card__title">Wavelet-ARIMA Laravel App</h3>
+            <p class="project-card__desc">Aplikasi web berbasis Laravel yang mengintegrasikan model Wavelet-ARIMA. Menyediakan antarmuka visual untuk peramalan time series dengan dashboard interaktif.</p>
+            <div class="project-card__meta">
+              <div class="project-card__tech">
+                <span class="tech-badge tech-badge--pink">Laravel</span>
+                <span class="tech-badge">Python</span>
+              </div>
+              <a href="https://github.com/juanlolowang/wavelet-arima-laravel-1" target="_blank" rel="noopener" class="project-card__link" id="link-wavelet-laravel">
+                GitHub
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- NFC Absensi -->
+        <div class="project-card reveal reveal-delay-1" data-category="iot" id="project-nfc-absensi">
+          <img src="assets/nfc_absensi_1779695420831.png" alt="NFC Absensi" class="project-card__image" id="img-nfc-absensi" loading="lazy">
+          <div class="project-card__body">
+            <span class="project-card__category">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4"/><path d="m17.2 7.8-2.8 2.8"/><path d="M20 12h-4"/><path d="m17.2 16.2-2.8-2.8"/><path d="M12 18v4"/><path d="m6.8 16.2 2.8-2.8"/><path d="M4 12h4"/><path d="m6.8 7.8 2.8 2.8"/></svg>
+              IoT
+            </span>
+            <h3 class="project-card__title">NFC Attendance System</h3>
+            <p class="project-card__desc">Sistem absensi modern berbasis teknologi NFC. Menggunakan PHP backend dengan integrasi hardware NFC reader untuk pencatatan kehadiran otomatis.</p>
+            <div class="project-card__meta">
+              <div class="project-card__tech">
+                <span class="tech-badge tech-badge--pink">PHP</span>
+                <span class="tech-badge tech-badge--gold">NFC</span>
+              </div>
+              <a href="https://github.com/juanlolowang/nfc-absensi" target="_blank" rel="noopener" class="project-card__link" id="link-nfc-absensi">
+                GitHub
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- To-Do List -->
+        <div class="project-card reveal reveal-delay-2" data-category="web" id="project-todo">
+          <img src="assets/todo_app_1779695456771.png" alt="To-Do List App" class="project-card__image" id="img-todo" loading="lazy">
+          <div class="project-card__body">
+            <span class="project-card__category">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              Web App
+            </span>
+            <h3 class="project-card__title">To-Do List App</h3>
+            <p class="project-card__desc">Aplikasi task management interaktif dengan antarmuka yang bersih dan intuitif. Fitur lengkap untuk mengatur, mengelola, dan menyelesaikan tugas sehari-hari.</p>
+            <div class="project-card__meta">
+              <div class="project-card__tech">
+                <span class="tech-badge tech-badge--gold">JavaScript</span>
+                <span class="tech-badge">HTML/CSS</span>
+              </div>
+              <a href="https://github.com/juanlolowang/To-Do-List" target="_blank" rel="noopener" class="project-card__link" id="link-todo">
+                GitHub
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Language Test -->
+        <div class="project-card reveal reveal-delay-3" data-category="web" id="project-language-test">
+          <img src="assets/language_test_1779695470873.png" alt="Language Test" class="project-card__image" id="img-language-test" loading="lazy">
+          <div class="project-card__body">
+            <span class="project-card__category">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              Collaboration
+            </span>
+            <h3 class="project-card__title">Language Test</h3>
+            <p class="project-card__desc">Proyek kolaborasi untuk menguji kapabilitas bahasa pemrograman dan tooling menggunakan ekosistem TypeScript yang modern.</p>
+            <div class="project-card__meta">
+              <div class="project-card__tech">
+                <span class="tech-badge tech-badge--teal">TypeScript</span>
+              </div>
+              <a href="https://github.com/presidentanjay/language-test" target="_blank" rel="noopener" class="project-card__link" id="link-language-test">
+                GitHub
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills / Tech Stack Section -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">Tech Stack</span>
+        <h2 class="section__title">Tools & Technologies</h2>
+        <p class="section__subtitle">Teknologi yang saya gunakan sehari-hari untuk membangun solusi.</p>
+      </div>
+
+      <div class="tech-grid reveal reveal-delay-1">
+        <div class="tech-item" id="tech-javascript">
+          <span class="tech-item__icon">⚡</span>
+          <span class="tech-item__name">JavaScript</span>
+        </div>
+        <div class="tech-item" id="tech-php">
+          <span class="tech-item__icon">🐘</span>
+          <span class="tech-item__name">PHP</span>
+        </div>
+        <div class="tech-item" id="tech-python">
+          <span class="tech-item__icon">🐍</span>
+          <span class="tech-item__name">Python</span>
+        </div>
+        <div class="tech-item" id="tech-mysql">
+          <span class="tech-item__icon">🐬</span>
+          <span class="tech-item__name">MySQL / SQL</span>
+        </div>
+        <div class="tech-item" id="tech-laravel">
+          <span class="tech-item__icon">🟥</span>
+          <span class="tech-item__name">Laravel</span>
+        </div>
+        <div class="tech-item" id="tech-git">
+          <span class="tech-item__icon">🐙</span>
+          <span class="tech-item__name">Git & Version Control</span>
+        </div>
+        <div class="tech-item" id="tech-ml">
+          <span class="tech-item__icon">🧠</span>
+          <span class="tech-item__name">Machine Learning Integration</span>
+        </div>
+        <div class="tech-item" id="tech-vscode">
+          <span class="tech-item__icon">💻</span>
+          <span class="tech-item__name">VS Code</span>
+        </div>
+        <div class="tech-item" id="tech-arduino">
+          <span class="tech-item__icon">🔧</span>
+          <span class="tech-item__name">Arduino</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__label">Kontak</span>
+        <h2 class="section__title">Juan Marten Daniel Lolowang</h2>
+        <p class="section__subtitle">Tertarik untuk berkolaborasi atau sekadar ngobrol? Jangan ragu untuk menghubungi saya.</p>
+      </div>
+
+      <div class="contact__links reveal reveal-delay-1">
+        <a href="https://github.com/juanlolowang" target="_blank" rel="noopener" class="contact-card" id="contact-github">
+          <div class="contact-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          </div>
+          <div class="contact-card__text">
+            <span class="contact-card__label">GitHub</span>
+            <span class="contact-card__value">juanlolowang</span>
+          </div>
+        </a>
+
+        <a href="mailto:juanlolowang7@gmail.com" class="contact-card" id="contact-email">
+          <div class="contact-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="contact-card__text">
+            <span class="contact-card__label">Email</span>
+            <span class="contact-card__value">juanlolowang7@gmail.com</span>
+          </div>
+        </a>
+
+        <a href="https://www.linkedin.com/in/juan-lolowang-55592021b/" target="_blank" rel="noopener" class="contact-card" id="contact-linkedin">
+          <div class="contact-card__icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </div>
+          <div class="contact-card__text">
+            <span class="contact-card__label">LinkedIn</span>
+            <span class="contact-card__value">in/juan-lolowang</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">
+        &copy; 2024 — <span>Juan Lolowang</span>. Built with ❤️ and lots of ☕
+      </p>
+      <div class="footer__links">
+        <a href="https://github.com/juanlolowang" target="_blank" rel="noopener" class="footer__link" id="footer-github">GitHub</a>
+        <a href="#hero" class="footer__link" id="footer-top">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+</body>
+</html>
